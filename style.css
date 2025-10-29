@@ -1,0 +1,41 @@
+* {
+    font-family: Roboto;
+}
+
+.header, .section-one {
+background-color:#1f2937;
+}
+
+.logo {
+font-size:24px;
+color: #f9faf8;
+}
+
+ul {
+list-style:none;
+}
+
+a, .text-one {
+    text-decoration:none;
+    font-size:18px;
+    color:#e5e7eb; 
+}
+h1 {
+    font-size:48px;
+    color:#f9faf8;
+    font-weight:900;
+}
+.section-one img {
+    width:350px;
+}
+button {
+    background-color: #3882f6;
+    color:#f9faf8;
+    border-color:#f9faf8; 
+    /*make it round*/
+}
+.section-two img {
+    width:150px;
+}
+
+
