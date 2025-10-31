@@ -1,11 +1,23 @@
 * {
     font-family: Roboto;
+    
 }
-
-.header, .section-one {
+body {
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+    
+}
+.hn1 {
 background-color:#1f2937;
+/*padding:0 500px;*/
 }
 
+.header {
+    display:flex;
+    justify-content: space-between;
+}
 .logo {
 font-size:24px;
 color: #f9faf8;
@@ -13,6 +25,12 @@ color: #f9faf8;
 
 ul {
 list-style:none;
+display:flex;
+gap:10px;
+padding: 0;
+margin:0 ;
+align-items:center;
+
 }
 
 a, .text-one {
@@ -25,17 +43,49 @@ h1 {
     color:#f9faf8;
     font-weight:900;
 }
-.section-one img {
-    width:350px;
+.s1left {
+    display:flex;
+    flex-direction:column;
+}
+.section-one {
+    display:flex;
+    flex:none;
+}
+.section-one img { 
+    width:200px;  }
+.image {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink: 0;
 }
 button {
     background-color: #3882f6;
     color:#f9faf8;
+    height:30px;
+    width:90px;
     border-color:#f9faf8; 
-    /*make it round*/
+    border-radius:8px;
 }
 .section-two img {
     width:150px;
+    border:3px solid #3882f6;
+    border-radius:8px;
 }
-
+h2 {
+    font-size:36px;
+    color:#1f2937;
+    font-weight:900;
+    display:flex;
+    justify-content: center;
+}
+.cards {
+   display:flex;
+   justify-content:center;
+   text-align:center;
+   gap:80px;
+}
+.card{
+   width:150px; 
+}
 
