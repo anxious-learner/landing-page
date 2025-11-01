@@ -2,18 +2,17 @@
     font-family: Roboto;
     
 }
-body {
-    display:flex;
-    flex-direction:column;
-    justify-content: center;
-    align-items:center;
-    
-}
+
 .hn1 {
 background-color:#1f2937;
 width:100%;
-}
+display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
 
+}
+/* fix header*/
 .header {
     display:flex;
     justify-content: space-between;
@@ -52,6 +51,7 @@ h1 {
     display:flex;
     flex:none;
     margin:50px 150px;
+    gap:15px;
 }
 .section-one img { 
     width:300px;  }
@@ -91,3 +91,28 @@ h2 {
    width:150px; 
 }
 
+.section-three {
+    background-color:#e5e7eb; 
+display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction: column;
+}
+.quote-container{  
+    
+    width:800px;
+}
+.quote {
+    font-size:36px;
+    color:#1f2937;
+    font-weight: 300; 
+    font-style:italic;
+}
+
+.customer {
+    font-size: 18px;
+    color:#1f2937;
+    font-weight:900;
+    display:flex;
+    justify-content: flex-end;
+}
